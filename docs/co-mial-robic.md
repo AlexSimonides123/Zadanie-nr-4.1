@@ -33,3 +33,15 @@
 3. Czy Reset ma działać w dowolnym stanie, czy tylko po zatrzymaniu.
 4. Co ma się stać z licznikiem cykli po Reset w trakcie przerwy.
 5. Czy pomiar ma być zachowywany po zamknięciu aplikacji.
+
+## Porównanie z siedmioma zasadami
+
+Z siedmiu zasad udało się odtworzyć sześć: uruchamianie pomiaru, zatrzymywanie pomiaru,
+wznowienie pomiaru, pokaz czasu, format czasu oraz brak zapisu historii. Nie udało się
+potwierdzić zasady automatycznego rozpoczynania przerwy i liczenia cykli, ponieważ bieżąca
+aplikacja jest stoperem, nie minutnikiem Pomodoro.
+
+W sytuacji, o której żadna z siedmiu zasad nie mówiła, bieżący stoper zachowuje wynik
+po zatrzymaniu i pozwala ponownie uruchomić pomiar od tego wyniku. Reset podczas przerwy
+nie istnieje, więc decyzję o jego działaniu podjął model — nie zaimplementował resetu ani
+licznika cykli.
